@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>BRB Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>BRB Panel</h1>
+
+<div class="menu">
+  <button onclick="mostrarEstoque()">Estoque</button>
+  <button onclick="mostrarCalculadora()">Calcular Preço</button>
+  <button onclick="mostrarImportacao()">Importação</button>
+</div>
+
+
+<div id="conteudo"></div>
+
+<input type="file" id="importFile" hidden onchange="importarProdutos(event)">
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
